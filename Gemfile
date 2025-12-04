@@ -58,6 +58,10 @@ gem "sassc-rails"
 gem "kramdown"
 gem "rouge"
 gem "kramdown-parser-gfm"
+gem "solid_queue"
+gem "mission_control-jobs"
+
+
 
 group :development, :test do
   gem "dotenv-rails"
